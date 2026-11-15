@@ -1,0 +1,11 @@
+@import url("colors.css");
+
+@define-color theme_button_decoration_focus_breeze #656959;
+@define-color theme_button_decoration_hover_breeze #656959;
+@define-color theme_button_decoration_focus_backdrop_breeze #656959;
+@define-color theme_button_decoration_hover_backdrop_breeze #656959;
+@define-color theme_hovering_selected_bg_color_breeze #656959;
+@define-color theme_selected_bg_color_breeze #656959;
+@define-color theme_view_active_decoration_color_breeze #656959;
+@define-color theme_view_hover_decoration_color_breeze #656959;
+@import 'colors.css';
